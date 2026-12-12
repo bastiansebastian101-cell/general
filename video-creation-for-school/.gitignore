@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+demo_project/
+examples/clips/
+*.mp4
+*.mov
+*.m4a

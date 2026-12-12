@@ -1,0 +1,16 @@
+{
+  "output": "my_project_video.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "transition": 0.5,
+  "music": { "file": "clips/music.m4a", "volume": 0.25, "fade_out": 2, "duck": true },
+  "segments": [
+    { "type": "title", "text": "How Plants Grow", "subtitle": "Biology project - Class 7B", "duration": 3 },
+    { "type": "clip", "file": "clips/01_experiment_setup.mp4", "start": 1, "end": 5, "caption": "Day 1: planting the seeds" },
+    { "type": "clip", "file": "clips/02_mixing_the_chemicals.mp4", "start": 0, "end": 6, "speed": 2, "caption": "One week later (2x speed)" },
+    { "type": "clip", "file": "clips/03_results_vertical_phone.mp4", "end": 4, "volume": 0, "caption": "The results", "caption_position": "top" },
+    { "type": "image", "file": "clips/04_class_photo.png", "duration": 4, "zoom": true, "caption": "Our team" },
+    { "type": "title", "text": "Thanks for watching!", "background": "#111827", "duration": 2.5 }
+  ]
+}
